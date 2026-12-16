@@ -1,0 +1,12 @@
+What does 5 > 3 and 2 > 4 evaluate to?|False|True|Error|None
+How many times does for i in range(3): run?|3|2|4|Forever
+What is printed by nums = [10, 20, 30] then print(nums[-1])?|30|10|20|Error
+What does print(add(2, 3)) show if add does a + b with no return?|None|5|Error|a + b
+What is x at the end of x = 0 then while x < 10: x += 3?|12|9|10|13
+Which exception does int('abc') raise?|ValueError|TypeError|NameError|IndexError
+What is a[1:4] when a = [1, 2, 3, 4, 5]?|[2, 3, 4]|[1, 2, 3, 4]|[2, 3, 4, 5]|[1, 2, 3]
+When does a finally block run?|Always, whether or not an error occurred|Only if an error occurs|Only if no error occurs|Never
+What does print(np.array([1, 2, 3]) * 2) show?|[2 4 6]|[1, 2, 3, 1, 2, 3]|[1 2 3 2]|Error
+What is np.arange(12).reshape(3, 4).shape?|(3, 4)|(12,)|(4, 3)|(3, 4, 1)
+What does df.iloc[0] return?|The first row, by integer position|The first column|The row labelled 0|The index object
+What does print(f(2)) show after f(1), given def f(x, lst=[]) appends x to lst and returns it?|[1, 2]|[2]|[1]|[]
