@@ -2,11 +2,6 @@
 
 A small command-line multiple-choice quiz written in Python. It loads questions from a text file, shuffles the answer options for each question, checks your answers, and saves your final score.
 
-## Requirements
-
-- Python 3
-- No third-party packages are required.
-
 ## Run the quiz
 
 From the repository directory, run:
